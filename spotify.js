@@ -4,7 +4,7 @@
 const AUTH = 'https://accounts.spotify.com';
 const API = 'https://api.spotify.com/v1';
 // user-library-read: GET /me/library/contains (the heart reads your real Liked Songs).
-const SCOPES = 'playlist-modify-private playlist-modify-public playlist-read-private playlist-read-collaborative user-read-playback-state user-modify-playback-state user-library-modify user-library-read';
+const SCOPES = 'playlist-modify-private playlist-read-private';
 const CLIENT_KEY = 'yt2sp:clientId';
 const TOKEN_KEY = 'yt2sp:token';
 
